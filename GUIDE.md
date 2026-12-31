@@ -1,43 +1,38 @@
 # One More Trey: production guide
 
-TikTok channel **@onemoretrey**. Audience: English speakers, mainly US. On-screen text and captions are always in English. The owner speaks Brazilian Portuguese.
+TikTok channel **@onemoretrey**. Audience: English speakers, mainly US. Narration, on-screen text and captions are in English. The owner speaks Brazilian Portuguese.
 
-## Style (the owner's rules)
-- The format he called perfect: **split screen, same guy, two choices**. See `videos/one-more-trey-two-choices.mp4` and `videos/one-more-trey-same-paycheck.mp4`.
-- Opening is fixed: top "SAME GUY.", bottom "SAME ___.", then the two choices in quotes. Date pill in the middle.
-- **Realistic, everyday stories only.** He rejected a rocket story as unrealistic. Success can be shown (shop, house, car, savings).
-- **Never repeat an idea.** New theme, new gags, new ending every time. Read LOG.md first.
-- Main character Trey: white figure, orange cap with an up arrow, teal hoodie, orange sneakers. The cap means he is trying.
-- About 35-40 s, 1080x1920, 30 fps, original motivational instrumental plus sound effects. One visual gag per scene.
-- End with the two halves meeting and a short line (IT'S NEVER TOO LATE / START TODAY, DON'T FAKE IT / BUILD IT). Always a new line and a new way of meeting.
-- No real people, brands, copyrighted characters or music, no invented statistics, no investment tips, no gambling or crypto, no body shaming, no self-harm themes.
+## The format (owner's decision, 2026-12-31): narrated spotlight, AT LEAST 35 SECONDS
+Every new video uses this style. The older split-screen cartoon format (`engine/`) is retired: do not use it unless he asks.
+- Black background, golden beam of light from above, dashed floor line, floating dust.
+- Main character: simple white peg figure with a small gold cap. Other people are dark, dim figures without a cap.
+- Thin gold outlines. Neon green for money or victory, blue for water, white and gold for the rest. Small spaced label plus one big glowing headline at the top.
+- English narration (Kokoro voice am_michael). Captions of 2 to 4 words, exactly the narrated words, one glowing keyword per caption.
+- One clear symbol per scene, something always moving, a new picture every 2 to 4 seconds.
+- Music: motivational instrumental, NO vocals, different key, chords and seed each time, well below the voice.
+- Length 35 to 45 s. `narrate` prints the duration: add lines or pauses if it is under 35.
 
-## How to build (in `engine/`)
-`pip install --break-system-packages skia-python numpy scipy`
-- `lib.py` character, poses, sky, effects. `sc2.py` street, stall, crowd, car. `sc3.py` split screen (`frame`, `room`, `excuse`, `lab`). `sc4.py` paycheck story: the best template to copy.
-- `person(c,i,...)` draws other people. `trey(...)` draws Trey.
-- Write a new module (e.g. `ep_breakup.py`) with functions `f(c,t)` and a list `SC=[(f,seconds),...]`.
-- Audio has two layers:
-  1. **Sound effects only**: a script that sets `os.environ['DUR']`, does `from synth import *`, places effects with `put(...)`, `cash`, `ding`, `crowd`, `engine`, `knock`, and ends with `finish('sfx.wav')`. Example with many effects: `example_sfx_paycheck.py`.
-  2. **Music** (the owner approved this sound on 2026-12-31: motivational instrumental, NO vocals): `motiv.make(...)`, then `motiv.mix(music, sfx, video, out, dur)`. Example: `example_music.py`. Change key, chord order, sections and seed for every video so that no two sound the same. Quiet piano for the sad or lonely part, full drums for the success, near silence before the turning point, then the big hit.
-  Needs `apt-get install -y fluidsynth fluid-soundfont-gm` and `pip install --break-system-packages mido`.
-- `python3 render.py MODULE preview out.jpg 1:0.5 1:2 ...`, look at it, and fix overlapping text, hidden faces and cut labels.
-- `python3 render.py MODULE scenes ...` (two processes in parallel), then `python3 render.py MODULE join sfx.wav draft.mp4` (this also leaves `joined.mp4`, the silent video, for `motiv.mix`).
-- Check the finished file: 1 frame per second contact sheet, duration, audio track present.
+## Stories
+- A short parable or a piece of simple arithmetic about discipline, patience, courage or not quitting. Hook in the first sentence, setback, turning point, one-line lesson, and an ending that points at the viewer (a question or a call to start).
+- **Never repeat** a theme, symbol or ending. Read LOG.md and the real posts first.
+- Realistic and honest: no invented statistics, studies or quotes, only arithmetic that is true. No get-rich promises, investment tips, gambling or crypto. No real people, brands or copyrighted characters. No body shaming, no self-harm themes. Do not retell a famous parable or a passage from a book: invent one.
+
+## How to build (work in a copy of `spotlight/`)
+1. `pip install --break-system-packages skia-python numpy scipy soundfile kokoro-onnx mido` and `apt-get install -y fluidsynth fluid-soundfont-gm`.
+2. Voice model: download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from `https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/` into the working folder (do not commit them).
+3. `n_NAME.py`: the script, with `narrate('NAME', L=[(sentence, [caption chunks with *gold* or #green#], pause), ...])`. Creates NAME.wav and NAME.json with the timing.
+4. `ep_NAME.py`: `import spot; spot.load('NAME'); from spot import *`, scene functions `f(c,t)` with absolute time, `T(i)` = start of line i, and `draw,SC=film([(start,scene),...])`. Best examples: `ep_well.py`, `ep_bag.py`, `ep_onehour.py`.
+5. `python3 pv.py ep_NAME out.jpg 1.0 2.5 ...` makes a contact sheet. Look at two frames per line. Fix overlaps, cut text, and pictures that do not match the words being said.
+6. `s_NAME.py`: sound effects (`synth`), music (`motiv.make`) and `mix`. Copy `s_well.py`.
+7. `python3 render.py ep_NAME scenes 1 3` and `scenes 2 4` in parallel, then `python3 render.py ep_NAME join NAME_mix.wav FINAL.mp4`.
+8. Check the final file: 35 s or more, 1080x1920, audio present, contact sheet.
 
 ## How to publish
-1. Commit and push the video to `videos/`.
-2. Public link: `https://raw.githubusercontent.com/jhonessinho-blip/onemoretrey/main/videos/NAME.mp4`
+1. Commit and push the video to `videos/`, the scripts to `spotlight/`.
+2. Public link: `https://raw.githubusercontent.com/jhonessinho-blip/onemoretrey/main/videos/FILE.mp4`
 3. Windsor.ai tool `tiktok_organic_create_video_post`, account from `get_connectors` (onemoretrey), `is_ai_generated: true`.
-4. Add a line to LOG.md and push.
-Never post the same video twice.
+4. Add a line to LOG.md and push. Never post the same video twice.
 
 ## Permission and checks
 - On 2026-12-31 the owner gave standing permission to create and publish the channel's videos without asking each time. Do not ask him to approve or do routine steps.
 - Before choosing a theme and before posting, read the real list of posts on TikTok (Windsor `get_data`, tiktok_organic: video_caption, video_views_count) AND LOG.md. The owner sometimes posts videos himself, with other captions. If unsure whether a video is already up, do not post it.
-- Newest full example of an episode: `ep_breakup.py`, `example_sfx_breakup.py`, `example_music_breakup.py`.
-
-## Second format: narrated spotlight ("dark" style)
-Made on 2026-12-31 at the owner's request, from a reference he sent. NOT part of the daily routine unless he says so.
-Black background, golden light beam from above, simple white peg figure with a small gold cap, neon green numbers, thin gold lines, about 28 s. English narration, captions of 2 to 4 words with one glowing keyword. Every number must be true arithmetic, never an invented statistic.
-Files: `ep_onehour.py` (drawing), `example_voice_onehour.py` (narration and `tl.json` timing, Kokoro voice am_michael; the model files come from the GitHub releases of thewh1teagle/kokoro-onnx, tag model-files-v1.0), `example_audio_onehour.py` (mix).

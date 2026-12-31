@@ -5,3 +5,7 @@ engine/*.jpg
 engine/list.txt
 engine/work/
 engine/score.mid
+*.onnx
+*.bin
+spotlight/*.json
+spotlight/*.mid

@@ -1,0 +1,22 @@
+from spotmix import *; D,TT=start('bag')
+import synth; from synth import *; X=synth.T
+def step(t,g=.18): put(thud(),t,g)
+def rock(t,g=.5): put(thud(),t,g);put(clank()[:5000]*.5,t,g*.12);x=X(.25);put(flt(rg.standard_normal(len(x)),[200,1500],'band')*np.exp(-18*x),t,g*.6)
+for i in range(6): step(.2+i*.5)
+put(pop(),TT(1),.25)
+for i in (2,3,4): put(whoosh(.35),TT(i)+.35,.15);put(pop(),TT(i)+.55,.2);rock(TT(i+1)-.36,.55+.1*i)
+for i in range(4): step(TT(5)+i*.65,.45)
+put(boomS(.3)[:26000]*np.linspace(1,0,26000),TT(6),.2)
+put(bell(76,2.5),TT(7),.08,0,.9);put(whoosh(.4,500,2500,.4),TT(7)+.8,.15)
+rock(TT(8)+.5,.55);rock(TT(8)+(TT(9)-TT(8))*.62+.15,.55);put(boomS(.3)[:40000]*np.linspace(1,0,40000),TT(9),.25)
+for i in range(5): put(thud(),TT(9)+.6+i*.62,.4);put(thud(),TT(9)+.76+i*.62,.25)
+g_=TT(10)+.25;put(whoosh(.7,300,7000,.97),g_-.7,.3);put(boomS(.6)[:60000]*np.linspace(1,0,60000),g_,.5);put(clank()[:9000],g_,.1)
+for i,m in enumerate((72,76,79,84,88,91)): put(bell(m,2.2),g_+i*.06,.10,0,.8)
+t=TT(11)
+while t<TT(12)+1.2: step(t,.16); t+=.28
+put(bell(84,2),TT(12)+1.2,.10,0,.8);put(bell(91,2),TT(12)+1.28,.08,0,.8)
+for i in range(4): put(whoosh(.3,600,2500,.6),TT(13)+.35+i*.28,.08,.4*(-1)**i)
+synth.finish('bag_sfx.wav')
+from motiv import make
+make('bag_mus.wav',D,2,[(0,'m'),(3,'M'),(10,'M'),(5,'M')],[(0,TT(2)-.1,1),(TT(2)-.1,TT(5),0),(TT(5),TT(7)-.3,2),(TT(7)-.2,TT(9),0),(TT(9),g_,4),(g_,TT(11)-.1,5),(TT(11)-.1,TT(13)-.1,3),(TT(13)-.1,D-1.0,1)],[g_,TT(11)-.1],(D-1.0,3,'M'),seed=58)
+mix('bag',D,'bag_mix.wav')
