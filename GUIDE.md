@@ -12,8 +12,12 @@ Every new video uses this style. The older split-screen cartoon format (`engine/
 - Music: motivational instrumental, NO vocals, different key, chords and seed each time, well below the voice.
 - Length 35 to 45 s. `narrate` prints the duration: add lines or pauses if it is under 35.
 
+## Topic (owner's decision, 2026-12-31 evening): MONEY AND GETTING RICH
+Every new video is about money: earning more, saving, spending traps, building a skill or a small business, patience with money, looking rich against being rich. Show amounts on screen, stacks of cash and growth. Keep it honest: true arithmetic only, said clearly when it is an example; no promise that the viewer will get rich, no returns presented as guaranteed, no advice to buy a stock, crypto or product, no gambling, no get-rich-quick. The lesson is always something the viewer controls.
+Best examples: `ep_penny.py`, `ep_bucket.py`.
+
 ## Stories
-- A short parable or a piece of simple arithmetic about discipline, patience, courage or not quitting. Hook in the first sentence, setback, turning point, one-line lesson, and an ending that points at the viewer (a question or a call to start).
+- A short parable or a piece of simple arithmetic about money, with discipline, patience or not quitting underneath. Hook in the first sentence, setback, turning point, one-line lesson, and an ending that points at the viewer (a question or a call to start).
 - **Never repeat** a theme, symbol or ending. Read LOG.md and the real posts first.
 - Realistic and honest: no invented statistics, studies or quotes, only arithmetic that is true. No get-rich promises, investment tips, gambling or crypto. No real people, brands or copyrighted characters. No body shaming, no self-harm themes. Do not retell a famous parable or a passage from a book: invent one.
 
