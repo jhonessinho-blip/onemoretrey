@@ -31,3 +31,8 @@ TikTok channel **@onemoretrey**. Audience: English speakers, mainly US. On-scree
 3. Windsor.ai tool `tiktok_organic_create_video_post`, account from `get_connectors` (onemoretrey), `is_ai_generated: true`.
 4. Add a line to LOG.md and push.
 Never post the same video twice.
+
+## Permission and checks
+- On 2026-12-31 the owner gave standing permission to create and publish the channel's videos without asking each time. Do not ask him to approve or do routine steps.
+- Before choosing a theme and before posting, read the real list of posts on TikTok (Windsor `get_data`, tiktok_organic: video_caption, video_views_count) AND LOG.md. The owner sometimes posts videos himself, with other captions. If unsure whether a video is already up, do not post it.
+- Newest full example of an episode: `ep_breakup.py`, `example_sfx_breakup.py`, `example_music_breakup.py`.

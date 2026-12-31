@@ -2,7 +2,7 @@
 import mido,subprocess,random
 R=random.Random(7)
 class Score:
-    P=dict(piano=(0,0,100),strings=(1,48,96),spic=(2,48,88),horn=(3,60,100),brass=(4,61,84),basses=(5,43,110),taiko=(6,116,118),bell=(7,9,64),timp=(8,47,112),drums=(9,None,104),lead=(10,49,104),bass=(11,38,84),pad=(12,89,70),cello=(13,42,100))
+    P=dict(piano=(0,0,100),strings=(1,48,96),spic=(2,48,88),horn=(3,60,100),brass=(4,61,84),basses=(5,43,110),taiko=(6,116,118),bell=(7,9,64),timp=(8,47,112),drums=(9,None,104),lead=(10,49,104),bass=(11,38,84),pad=(12,89,70),cello=(13,42,100),gtr=(14,24,122))
     def __init__(s): s.ev=[]
     def n(s,ins,m,t,d,v=90,h=.006):
         ch=s.P[ins][0]; t=max(0,t+R.uniform(-h,h)); v=int(max(1,min(127,v+R.uniform(-5,5))))
