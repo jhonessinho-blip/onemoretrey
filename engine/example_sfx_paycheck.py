@@ -62,6 +62,12 @@ def crowd(s,d,g): x=T(d);n=flt(rg.standard_normal(len(x)),[700,3500],'band');put
 def engine(s,d,g,pan=0,f0=70,f1=110): x=T(d);ph=np.cumsum(np.linspace(f0,f1,len(x)))/SR;put(flt(np.tanh(3*((ph%1)-.5)+1.5*((ph*.5%1)-.5)),800)*np.sin(np.pi*x/d)**.7,s,g,pan,.1)
 def horn(t,g=.14): x=T(.14);put((np.sin(6.283*440*x)+np.sin(6.283*554*x))*.5,t,g)
 def knock(t): put(thud(),t,1.0);put(boomS(.3)[:12000]*np.linspace(1,0,12000),t,.2)
+
+_z=lambda *k,**q:np.zeros(10)
+_b=bell
+def bell(m,d=2): return _z() if d==1 else _b(m,d)
+pad=piano=ep=pluck=bass=kick=snare=hat=_z
+def lofi(*k,**q): pass
 put(ep(57,3),0,.06,0,.6);put(ep(64,3),.02,.05,0,.6);put(pop(),.03,.35);put(pop(),.52,.35)
 put(bell(88,.5),.78,.2);put(bell(93,.9),.9,.2);cash(1.05,.2)
 for m in(57,60,64): put(ep(m),1.6,.09,0,.4)
@@ -107,4 +113,4 @@ put(pad((36,48,60,64,67,72),1.0,2500,.03),36,.42,0,.6);put(kick(),36,.6);put(pia
 L=int(1.6*SR);ir=rg.standard_normal((L,2))*np.exp(-4.2*np.arange(L)/SR)[:,None]
 M=2**21;rev=np.fft.irfft(np.fft.rfft(wet,M,axis=0)*np.fft.rfft(ir,M,axis=0),M,axis=0)[:N];rev=flt(rev.T,250,'high').T*.022
 o=np.tanh((dry+rev)*1.25);o*=.93/abs(o).max();o[-int(.5*SR):]*=np.linspace(1,0,int(.5*SR))[:,None]
-wavfile.write('d.wav',SR,(o*32767).astype(np.int16))
+wavfile.write('d_sfx.wav',SR,(o*32767).astype(np.int16))

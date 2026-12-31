@@ -8,7 +8,7 @@ TikTok channel **@onemoretrey**. Audience: English speakers, mainly US. On-scree
 - **Realistic, everyday stories only.** He rejected a rocket story as unrealistic. Success can be shown (shop, house, car, savings).
 - **Never repeat an idea.** New theme, new gags, new ending every time. Read LOG.md first.
 - Main character Trey: white figure, orange cap with an up arrow, teal hoodie, orange sneakers. The cap means he is trying.
-- About 35-40 s, 1080x1920, 30 fps, original synth music plus sound effects. One visual gag per scene.
+- About 35-40 s, 1080x1920, 30 fps, original motivational instrumental plus sound effects. One visual gag per scene.
 - End with the two halves meeting and a short line (IT'S NEVER TOO LATE / START TODAY, DON'T FAKE IT / BUILD IT). Always a new line and a new way of meeting.
 - No real people, brands, copyrighted characters or music, no invented statistics, no investment tips, no gambling or crypto, no body shaming, no self-harm themes.
 
@@ -17,9 +17,12 @@ TikTok channel **@onemoretrey**. Audience: English speakers, mainly US. On-scree
 - `lib.py` character, poses, sky, effects. `sc2.py` street, stall, crowd, car. `sc3.py` split screen (`frame`, `room`, `excuse`, `lab`). `sc4.py` paycheck story: the best template to copy.
 - `person(c,i,...)` draws other people. `trey(...)` draws Trey.
 - Write a new module (e.g. `ep_breakup.py`) with functions `f(c,t)` and a list `SC=[(f,seconds),...]`.
-- Audio: a script that sets `os.environ['DUR']`, does `from synth import *`, places sounds with `put(...)` and ends with `finish('audio.wav')`. See `example_audio_paycheck.py` for a full score.
+- Audio has two layers:
+  1. **Sound effects only**: a script that sets `os.environ['DUR']`, does `from synth import *`, places effects with `put(...)`, `cash`, `ding`, `crowd`, `engine`, `knock`, and ends with `finish('sfx.wav')`. Example with many effects: `example_sfx_paycheck.py`.
+  2. **Music** (the owner approved this sound on 2026-12-31: motivational instrumental, NO vocals): `motiv.make(...)`, then `motiv.mix(music, sfx, video, out, dur)`. Example: `example_music.py`. Change key, chord order, sections and seed for every video so that no two sound the same. Quiet piano for the sad or lonely part, full drums for the success, near silence before the turning point, then the big hit.
+  Needs `apt-get install -y fluidsynth fluid-soundfont-gm` and `pip install --break-system-packages mido`.
 - `python3 render.py MODULE preview out.jpg 1:0.5 1:2 ...`, look at it, and fix overlapping text, hidden faces and cut labels.
-- `python3 render.py MODULE scenes ...` (two processes in parallel), then `python3 render.py MODULE join audio.wav ../videos/NAME.mp4`.
+- `python3 render.py MODULE scenes ...` (two processes in parallel), then `python3 render.py MODULE join sfx.wav draft.mp4` (this also leaves `joined.mp4`, the silent video, for `motiv.mix`).
 - Check the finished file: 1 frame per second contact sheet, duration, audio track present.
 
 ## How to publish
