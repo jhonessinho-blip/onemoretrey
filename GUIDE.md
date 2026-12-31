@@ -36,3 +36,8 @@ Never post the same video twice.
 - On 2026-12-31 the owner gave standing permission to create and publish the channel's videos without asking each time. Do not ask him to approve or do routine steps.
 - Before choosing a theme and before posting, read the real list of posts on TikTok (Windsor `get_data`, tiktok_organic: video_caption, video_views_count) AND LOG.md. The owner sometimes posts videos himself, with other captions. If unsure whether a video is already up, do not post it.
 - Newest full example of an episode: `ep_breakup.py`, `example_sfx_breakup.py`, `example_music_breakup.py`.
+
+## Second format: narrated spotlight ("dark" style)
+Made on 2026-12-31 at the owner's request, from a reference he sent. NOT part of the daily routine unless he says so.
+Black background, golden light beam from above, simple white peg figure with a small gold cap, neon green numbers, thin gold lines, about 28 s. English narration, captions of 2 to 4 words with one glowing keyword. Every number must be true arithmetic, never an invented statistic.
+Files: `ep_onehour.py` (drawing), `example_voice_onehour.py` (narration and `tl.json` timing, Kokoro voice am_michael; the model files come from the GitHub releases of thewh1teagle/kokoro-onnx, tag model-files-v1.0), `example_audio_onehour.py` (mix).
