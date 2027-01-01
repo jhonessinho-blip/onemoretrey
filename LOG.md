@@ -5,7 +5,7 @@
 | 2026-12-31 13:37 | one-more-trey-two-choices.mp4 | same alarm, habits over a year | START TODAY | posted by the owner with his own music |
 | 2026-12-31 18:00 | one-more-trey-one-hour.mp4 | 24 hours, one hour a day, blocks, stairs, crown, door | YOUR HOUR STARTS TONIGHT | posted |
 | 2026-12-31 20:00 | one-more-trey-the-penny.mp4 | a million today or a penny that doubles for 30 days, bar chart, calendar | DON'T QUIT ON DAY 20 | posted |
-| 2026-12-31 22:00 | one-more-trey-the-bucket.mp4 | income pouring into a bucket with holes, spending leaks | WHERE IS YOURS LEAKING? | planned |
+| 2026-12-31 22:00 | one-more-trey-the-bucket.mp4 | income pouring into a bucket with holes, spending leaks | WHERE IS YOURS LEAKING? | posted |
 | reserve | one-more-trey-one-well.mp4 | two men digging for water, ten holes against one well | GO DEEPER | finished but NOT posted, not about money: do not post unless the owner asks |
 | reserve | one-more-trey-the-bag.mp4 | climbing a mountain with a bag of stones (other people's words) | WHAT'S IN YOUR BAG? | finished but NOT posted, not about money: do not post unless the owner asks |
 | not posted | one-more-trey-same-paycheck.mp4, one-more-trey-same-breakup.mp4 | split-screen format, retired | | do not post |
