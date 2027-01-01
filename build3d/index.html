@@ -4,5 +4,5 @@
 <script type=module>
 const ep=new URLSearchParams(location.search).get('ep');
 const p=await Promise.all(['lib.js','ep_'+ep+'.js','tail.js'].map(f=>fetch(f).then(r=>r.text())));
-const s=document.createElement('script');s.type='module';s.textContent=p.join('\n');document.body.append(s);
+window.CITY=p[1].startsWith('//@city');const s=document.createElement('script');s.type='module';s.textContent=p.join('\n');document.body.append(s);
 </script>

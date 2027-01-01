@@ -8,9 +8,13 @@
 | 2026-12-31 22:00 | one-more-trey-the-bucket.mp4 | income pouring into a bucket with holes, spending leaks | WHERE IS YOURS LEAKING? | posted |
 | 2027-01-01 09:00 | one-more-trey-the-lights.mp4 | looking rich against being rich: Leo and Sam, light switch, tags (bank's, loan, card), paychecks stop, wall of 15 month bricks | HOW LONG COULD YOU STAND? | posted |
 | 2027-01-01 18:00 | one-more-trey-the-chain.mp4 | $1,000 card debt at 2% a month: $20 a month never moves it, $1 more a day ends it in 26 months; hungry iron ball on a chain that eats bills, dead phone, 30 coins | WHICH DEBT WOULD YOU BREAK FIRST? | posted |
+| 2027-01-01 20:00 | build-10x25-two-story.mp4 | 3D construction: two-story house on a 10x25 m lot, 3 bedrooms, pool, solar, rain barrel | WHAT WOULD YOU CHANGE ABOUT THIS HOUSE? | posted |
 | reserve | one-more-trey-one-well.mp4 | two men digging for water, ten holes against one well | GO DEEPER | finished but NOT posted, not about money: do not post unless the owner asks |
 | reserve | one-more-trey-the-bag.mp4 | climbing a mountain with a bag of stones (other people's words) | WHAT'S IN YOUR BAG? | finished but NOT posted, not about money: do not post unless the owner asks |
 | not posted | one-more-trey-same-paycheck.mp4, one-more-trey-same-breakup.mp4 | split-screen format, retired | | do not post |
+
+## Complex ideas not used yet (invent more)
+beach resort with 30 cabins / vertical farm block with homes on top / motel turned into studio apartments / container market with homes above / retirement village around an orchard / student campus on one block / floating village on a lake / mountain village with a cable car / office park turned into a neighbourhood / farm with a hotel / one street where every house shares one big yard
 
 ## Construction ideas not used yet (invent more)
 tiny 5x20 lot with three floors / container house with 4 containers / house on a steep slope / duplex: live in one, rent the other / house around a tree / courtyard house with no front windows / flood-proof house on stilts / shop downstairs, home upstairs / 20 m2 studio where everything folds / farmhouse with a wraparound porch / old house renovated wall by wall / beach house for strong wind / three mistakes that ruin a small lot / one lot, three families / house that stays cool without air conditioning

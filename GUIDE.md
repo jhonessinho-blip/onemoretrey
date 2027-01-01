@@ -10,6 +10,7 @@ Every new video is a 3D diorama of a house or building that builds itself, like 
 - Every thing the narration names must be visible at that moment.
 - Vary the concept every time (lot size, number of floors, shape, place, material, colours, story). Whenever it fits, tie it to money: building in stages, rental unit, small cheap home, wasted space.
 - Honest: no invented prices, costs, statistics or savings promises. Believable plans: stairs that fit, doors to every room, windows. It is an illustration, not an engineering project.
+- Two kinds, alternate them: **one house** (template `ep_grow.js`) and, asked for by the owner on 2027-01-01, **a whole complex** on a big lot: shops, homes, parking, leisure, the owner's house (template `ep_village.js`). At least one of the 3 daily videos is a complex.
 - The older formats (`spotlight/`, `engine/`) are retired: do not use them unless he asks.
 
 ## Never repeat

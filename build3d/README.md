@@ -18,6 +18,12 @@ x = 0..10 across the lot, y = height, d = depth from the street (0) to the back.
 - `LB` rows: `['a',t0,t1,'TEXT',x,y,d,'#color']`; color 0 = big number.
 - Sounds are automatic from all of this; `SOUNDS` adds `whoosh, coin, lapse, shine, splash, rain`.
 
+## Whole complexes (city mode)
+`ep_village.js` is the template. First line `//@city` switches the library to large scale: no default neighbours, far camera, wide shadows, every `G` group merged into few meshes. Lot there: x -25..35, d 0..100.
+- `PREVIEW=[t0,t1,sceneTime]` opens with the finished complex, then cuts to empty land. Put two camera rows .01 s apart at the cut.
+- Order that works: finished view, lot size, coloured zones with pills, one zone at a time from the street to the back, a clever detail (rain, sun, no cars), the best place last, final aerial with a summary and a "where would you live?" question.
+- Count what is said: 40 spots means 40 spots drawn.
+
 ## Steps
 1. `bash setup.sh`
 2. `python3 narrate3d.py NAME` (prints timings; final video = this length; aim for 45 to 58 s, never under 35)

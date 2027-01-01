@@ -1,0 +1,8 @@
+[["a1","This whole *village* sits on *one* lot.",0.16],["a2","*Sixty* by a *hundred* meters of dirt.",0.14],["a3","Shops, parking, houses, apartments, and a big empty *middle*.",0.25],
+["b1","Up front, *six* *shops*, so the street side is never dead.",0.14],["b2","Cars stop *right* *here*: forty spots, under *solar* roofs.",0.14],["b3","Past this gate, there are *no* cars.",0.28],
+["c1|c2","On the left, *ten* townhouses,| each one with its own *backyard*.",0.25],
+["d1|d2","On the right, two buildings, *five* floors each.| That's *forty* apartments, every one with a *balcony*.",0.28],
+["e1|e2","And the middle, where most people would pour asphalt?| He made it a *park*.",0.12],["e3","A lake, a playground, and a *pool* for everyone.",0.25],
+["f1","When it rains, the roofs fill the *lake*, and the lake waters the gardens.",0.28],
+["g1","And way in the back, with the *best* view?",0.1],["g2","*His* house.",0.35],
+["h1","Ten houses, forty apartments, six shops, *zero* cars inside.",0.22],["h2|h3","So, where would you *live*:| the townhouse, the apartment, or *his* place?",1.6]]
