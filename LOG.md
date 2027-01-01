@@ -9,6 +9,7 @@
 | 2027-01-01 09:00 | one-more-trey-the-lights.mp4 | looking rich against being rich: Leo and Sam, light switch, tags (bank's, loan, card), paychecks stop, wall of 15 month bricks | HOW LONG COULD YOU STAND? | posted |
 | 2027-01-01 18:00 | one-more-trey-the-chain.mp4 | $1,000 card debt at 2% a month: $20 a month never moves it, $1 more a day ends it in 26 months; hungry iron ball on a chain that eats bills, dead phone, 30 coins | WHICH DEBT WOULD YOU BREAK FIRST? | posted |
 | 2027-01-01 20:00 | build-10x25-two-story.mp4 | 3D construction: two-story house on a 10x25 m lot, 3 bedrooms, pool, solar, rain barrel | WHAT WOULD YOU CHANGE ABOUT THIS HOUSE? | posted |
+| 2027-01-01 22:00 | build-grow.mp4 | 3D construction: house built in stages, one room in year 1, savings jar, starter bars, 2nd floor year 6, rents out the first room | WAIT FOR THE PERFECT HOUSE OR START WITH ONE ROOM? | scheduled |
 | reserve | one-more-trey-one-well.mp4 | two men digging for water, ten holes against one well | GO DEEPER | finished but NOT posted, not about money: do not post unless the owner asks |
 | reserve | one-more-trey-the-bag.mp4 | climbing a mountain with a bag of stones (other people's words) | WHAT'S IN YOUR BAG? | finished but NOT posted, not about money: do not post unless the owner asks |
 | not posted | one-more-trey-same-paycheck.mp4, one-more-trey-same-breakup.mp4 | split-screen format, retired | | do not post |
