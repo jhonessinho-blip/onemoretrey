@@ -12,5 +12,8 @@
 | reserve | one-more-trey-the-bag.mp4 | climbing a mountain with a bag of stones (other people's words) | WHAT'S IN YOUR BAG? | finished but NOT posted, not about money: do not post unless the owner asks |
 | not posted | one-more-trey-same-paycheck.mp4, one-more-trey-same-breakup.mp4 | split-screen format, retired | | do not post |
 
+## Construction ideas not used yet (invent more)
+tiny 5x20 lot with three floors / container house with 4 containers / house on a steep slope / duplex: live in one, rent the other / house around a tree / courtyard house with no front windows / flood-proof house on stilts / shop downstairs, home upstairs / 20 m2 studio where everything folds / farmhouse with a wraparound porch / old house renovated wall by wall / beach house for strong wind / three mistakes that ruin a small lot / one lot, three families / house that stays cool without air conditioning
+
 ## Money ideas not used yet (invent more)
 the $20 haircut that became a business / two brothers, one raise / the price of one coffee in hours of work / the man who sold his time and the man who built a machine / the first $1,000 is the hardest / the coat with full pockets and holes / the shop that opened with one customer / the seed money he almost ate / paying yourself first / the skill that paid for everything

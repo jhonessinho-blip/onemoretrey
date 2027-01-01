@@ -9,3 +9,10 @@ engine/score.mid
 *.bin
 spotlight/*.json
 spotlight/*.mid
+build3d/node_modules
+build3d/*.mp4
+build3d/*.jpg
+build3d/*_ev.json
+build3d/*_log*
+build3d/*_l.txt
+build3d/[!n]*.json

@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Mont;src:url(mont.ttf);font-weight:100 900}body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id=o></canvas>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type=module>
+const ep=new URLSearchParams(location.search).get('ep');
+const p=await Promise.all(['lib.js','ep_'+ep+'.js','tail.js'].map(f=>fetch(f).then(r=>r.text())));
+const s=document.createElement('script');s.type='module';s.textContent=p.join('\n');document.body.append(s);
+</script>

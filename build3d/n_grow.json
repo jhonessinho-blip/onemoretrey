@@ -1,0 +1,8 @@
+[["a1","He couldn't *afford* a house.",0.12],["a2","So he built *one* *room*.",0.25],
+["b1|b2","*Year* *one*. Thirty square meters.| A bed, a tiny kitchen, and a bathroom.",0.14],["b3","No garage. No pool. But no *rent*, either.",0.25],
+["c1","Every month, the money he used to spend on rent, went into a *jar*.",0.28],
+["d1|d2|d3","*Year* *three*. That jar became a living room,| a real *bedroom*,| and stairs to *nowhere*.",0.25],
+["e1","The neighbors *laughed* at the bars sticking out of his roof.",0.16],["e2","But the *foundation* was made for *two* floors from day one.",0.28],
+["f1","*Year* *six*. The second floor locks right into those bars.",0.14],["f2","Two more *bedrooms*, and a terrace on top of the first room.",0.28],
+["g1","*Year* *eight*. Roof, paint, solar, garden.",0.16],["g2","And that first little room? He *rents* it out.",0.3],
+["h1","Same lot. Same guy. One *room* at a time.",0.25],["h2|h3","So, would you wait for the perfect house,| or *start* with one room?",1.6]]
