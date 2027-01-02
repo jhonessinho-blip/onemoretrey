@@ -24,6 +24,9 @@ x = 0..10 across the lot, y = height, d = depth from the street (0) to the back.
 - Order that works: finished view, lot size, coloured zones with pills, one zone at a time from the street to the back, a clever detail (rain, sun, no cars), the best place last, final aerial with a summary and a "where would you live?" question.
 - Count what is said: 40 spots means 40 spots drawn.
 
+## Narrow lot and cutaway (ep_hole.js)
+`ep_hole.js` is the template for a house squeezed between two buildings. Put the left neighbour and the left walls inside `leftG` (with `inL(()=>...)`) and shrink it in `update` to show the whole house cut open from the side; `farL` hides the default houses on that side. `flow(mkA(...))` draws moving arrows for sun and air. To set the sun yourself, change `sun.position` inside `update`.
+
 ## Steps
 1. `bash setup.sh`
 2. `python3 narrate3d.py NAME` (prints timings; final video = this length; aim for 45 to 58 s, never under 35)
